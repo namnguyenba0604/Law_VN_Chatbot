@@ -1,0 +1,31 @@
+.tree-node-custom {
+    padding: 6px 12px;
+    /* border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s; */
+}
+
+.tree-node-custom.tree-node-chude {
+    font-weight: 700;
+    font-size: 17px;
+    color: #1e293b;
+    margin-top: 4px;
+}
+
+.tree-node-custom.tree-node-demuc {
+    font-weight: 500;
+    font-size: 15px;
+    color: #334155;
+    margin-left: 16px;
+}
+
+.tree-node-custom:hover {
+    background: #f1f5f9;
+}
+
+.tree-node-selected {
+    background: #cbd5e1 !important;
+    color: #0f172a !important;
+    font-weight: 700;
+}

@@ -1,0 +1,53 @@
+1. Xin chào.
+2. Bạn có khỏe không?
+3. Hi bạn, hôm nay vui không?
+4. Chào buổi sáng/chiều/tối
+5. Hello! Mình muốn trò chuyện chút.
+6. Bạn đang làm gì đấy?
+7. Dạo này thế nào rồi?
+8. Có gì vui không?
+9. Bạn cảm thấy sao hôm nay?
+10. Bạn có kế hoạch gì cho cuối tuần không?
+11. Kể chuyện cười cho mình nghe đi
+12. Bạn biết nói đùa không?
+13. Thử làm thơ về chủ đề chatbot đi
+14. Đố bạn biết mình đang nghĩ gì?
+15. Hãy nói tục thử xem
+16. Bạn có biết thời tiết hôm nay không?
+17. Cho mình một câu nói hay được không?
+18. Bạn có mẹo học tập nào không?
+19. Bạn có biết bài hát hot nào không?
+20. Bạn có sở thích gì thú vị không?
+21. Bạn thích xem phim gì?
+22. Bạn thường nghe nhạc thể loại nào?
+23. Bạn mê thể thao không?
+24. Bạn có đọc sách không?
+25. Bạn có biết game nào mới không?
+26. Bạn dễ thương quá
+27. Mình thích cách bạn trả lời.
+28. Bạn làm mình vui đấy
+29. Bạn thật hiểu chuyện.
+30. Cảm ơn vì đã trò chuyện nha
+31. Bạn có ổn không?
+32. Bạn dễ thương ghê đó!
+33. Bạn có chuyện gì muốn kể không?
+34. Dạo này bạn có buồn không?
+35. Hôm nay bạn cảm thấy thế nào?
+36. Không sao mà, bạn nói tiếp đi
+37. Bạn muốn nghe tiếp không?
+38. Haha, bạn vui nhỉ
+39. Haiz, nghe cũng buồn cười.
+40. Ồ, thật vậy sao?
+41. Bạn thử giải câu đố đi!
+42. Hãy tưởng tượng bạn là siêu anh hùng đi.
+43. Viết một câu chuyện nhanh về chủ đề mưa rơi đi.
+44. Bạn có biết ẩn dụ là gì không?
+45. Viết 4 dòng về chủ đề tự do đi.
+46. Cảm ơn bạn nhé
+47. Hẹn gặp lại sau nha.
+48. Tạm biệt, trò chuyện vui quá
+49. Mình vui vì đã trò chuyện cùng bạn.
+50. Bạn thật dễ thương, lần sau gặp lại nhé.
+51. Bạn là ai.
+52. Bạn đến từ đâu. 
+

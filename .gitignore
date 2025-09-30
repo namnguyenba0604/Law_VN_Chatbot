@@ -1,0 +1,9 @@
+.env
+./law-crawler/.gitignore
+node_modules/
+./backend/law-service/.gitignore
+./backend/auth-service/.gitignore
+./backend/rag/.gitignore
+auth-sql/
+law-sql/
+qna-sql/

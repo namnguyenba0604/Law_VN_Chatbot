@@ -1,0 +1,59 @@
+.message-box {
+    max-width: 600px;
+    width: 100%;
+}
+.message {
+    padding: 20px 20px 20px 28px;
+    color: white;
+    border-radius: 12px;
+    width: 100%;
+    border: 1px solid #e0e0e0;
+    /* box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px; */
+}
+.message.bot {
+    background: #E3F0FF;
+    color: #222;
+    padding: 20px 20px 20px 32px;
+    border: 1px solid #b3d9ff;
+}
+
+.message.bot p {
+    background: #E3F0FF;
+    color: #222;
+}
+
+.message.user {
+    background-color: #fff !important;
+    color: #222 !important;
+    border: 1px solid #d0d0d0;
+}
+
+.message-box .message.user p {
+    color: #222 !important;
+}
+
+.markdown-content {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.markdown-content p {
+    margin: 0;
+}
+
+.markdown-content a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.message-box .time {
+    font-size: 14px;
+    opacity: 0.8;
+    padding: 7px 14px;
+}
+.items-end {
+    align-items: flex-end;
+}
+.items-start {
+    align-items: flex-start;
+}

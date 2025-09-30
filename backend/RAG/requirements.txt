@@ -1,0 +1,36 @@
+# Core RAG dependencies
+langchain-huggingface
+langchain-chroma
+langchain-openai
+langchain
+sentence-transformers
+
+# Web framework
+flask
+flask_cors
+
+# Machine Learning
+torch
+transformers
+
+# Database
+pyMySql[rsa]
+peewee
+
+# Utilities
+python-dotenv
+redis==5.0.1
+PyJWT
+waitress
+requests
+typing-extensions
+
+# Aggregation Agent specific
+langchain-community
+chromadb
+openai
+
+# Hybrid search dependencies
+rank-bm25
+numpy
+underthesea
